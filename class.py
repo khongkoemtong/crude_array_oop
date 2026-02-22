@@ -38,8 +38,7 @@ class Student :
                 Age : {mydata.age}
                 gender:{mydata.gender}
 
-    """)
-                 
+    """)          
         for mydata in myarray :
             if mydata.name == search_value :
                 found=True
@@ -48,7 +47,6 @@ class Student :
                 Name : {mydata.name}
                 Age : {mydata.age}
                 gender:{mydata.gender}
-
     """)                 
         if found==False :
             print("Search student not found !")         
